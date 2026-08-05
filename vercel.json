@@ -1,6 +1,5 @@
 {
   "buildCommand": "cd personal-knowledge-base && npm run build",
   "installCommand": "cd personal-knowledge-base && npm install",
-  "devCommand": "cd personal-knowledge-base && npm run dev",
-  "root": "personal-knowledge-base"
+  "devCommand": "cd personal-knowledge-base && npm run dev"
 }
